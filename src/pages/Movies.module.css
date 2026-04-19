@@ -1,0 +1,97 @@
+.page {
+  min-height: 100vh;
+  padding: 7rem 2rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header { margin-bottom: 1.5rem; }
+
+.header h1 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 900;
+  color: var(--text-primary);
+  margin: 0 0 0.25rem;
+}
+
+.sub { font-size: 0.9rem; color: var(--text-muted); margin: 0; }
+
+/* ── Genre Chips ───────────────────────────────── */
+.genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.chip {
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  border: 1.5px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.04);
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+.chip:hover {
+  background: rgba(255,255,255,0.1);
+  color: var(--text-primary);
+  border-color: rgba(255,255,255,0.25);
+}
+.chipActive {
+  background: linear-gradient(135deg, #e50914, #c8000f);
+  border-color: #e50914;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(229,9,20,0.35);
+}
+
+.error {
+  color: #f87171;
+  padding: 0.75rem 1rem;
+  background: rgba(248,113,113,0.1);
+  border-radius: 10px;
+  border: 1px solid rgba(248,113,113,0.3);
+  margin-bottom: 1.5rem;
+}
+
+/* ── Grid ──────────────────────────────────────── */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+/* ── Pagination ────────────────────────────────── */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.pageBtn {
+  padding: 0.6rem 1.4rem;
+  border-radius: 50px;
+  border: 1.5px solid rgba(255,255,255,0.15);
+  background: rgba(255,255,255,0.06);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+.pageBtn:hover:not(:disabled) {
+  background: rgba(229,9,20,0.2);
+  border-color: rgba(229,9,20,0.5);
+}
+.pageBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.pageInfo { font-size: 0.88rem; color: var(--text-muted); }

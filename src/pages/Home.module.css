@@ -1,0 +1,10 @@
+.main {
+  min-height: 100vh;
+}
+
+.rows {
+  padding: 2rem 0 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}

@@ -1,0 +1,91 @@
+.page {
+  min-height: 100vh;
+  padding: 7rem 2rem 4rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.heading {
+  margin-bottom: 2rem;
+}
+
+.heading h1 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0 0 0.25rem;
+}
+
+.queryHighlight {
+  background: linear-gradient(135deg, #e50914, #ff8080);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.count {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.error {
+  color: #f87171;
+  background: rgba(248,113,113,0.1);
+  border: 1px solid rgba(248,113,113,0.3);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ── Empty states ──────────────────────────────── */
+.empty,
+.emptyQuery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 5rem 1rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.empty span { font-size: 4rem; }
+.empty p    { font-size: 1.1rem; color: var(--text-primary); margin: 0; }
+.empty small { font-size: 0.85rem; }
+
+.searchIcon { font-size: 4rem; opacity: 0.4; }
+.emptyQuery p { font-size: 1rem; }
+
+/* ── Grid ──────────────────────────────────────── */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+/* ── Load More ─────────────────────────────────── */
+.loadMoreWrapper {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 0;
+}
+
+.loadMore {
+  background: linear-gradient(135deg, #e50914, #c8000f);
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.75rem 2.5rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: inherit;
+  box-shadow: 0 4px 20px rgba(229,9,20,0.4);
+}
+.loadMore:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(229,9,20,0.6);
+}

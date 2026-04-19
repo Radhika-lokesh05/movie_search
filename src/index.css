@@ -1,0 +1,114 @@
+/* ═══════════════════════════════════════════════════════════
+   CineVerse — Global Styles + Design Tokens
+   ═══════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ── Design Tokens ─────────────────────────────────────────── */
+:root {
+  /* Dark theme (default) */
+  --bg:            #0a0a0f;
+  --surface:       #111118;
+  --card-bg:       #16161f;
+  --card-hover:    #1e1e2a;
+  --text-primary:  #f0f0f5;
+  --text-muted:    #8888a8;
+  --border:        rgba(255, 255, 255, 0.07);
+  --accent:        #e50914;
+  --accent-hover:  #c8000f;
+  --glow:          rgba(229, 9, 20, 0.25);
+  --scrollbar-bg:  #1a1a25;
+  --scrollbar-thumb: #e50914;
+}
+
+/* Light theme */
+[data-theme='light'] {
+  --bg:            #f4f4f8;
+  --surface:       #ffffff;
+  --card-bg:       #ffffff;
+  --card-hover:    #f0f0f6;
+  --text-primary:  #0d0d14;
+  --text-muted:    #66667a;
+  --border:        rgba(0, 0, 0, 0.08);
+  --scrollbar-bg:  #e8e8f0;
+  --scrollbar-thumb: #e50914;
+}
+
+/* ── Reset ─────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Custom Scrollbar ──────────────────────────────────────── */
+::-webkit-scrollbar              { width: 6px; height: 6px; }
+::-webkit-scrollbar-track        { background: var(--scrollbar-bg); }
+::-webkit-scrollbar-thumb        { background: var(--scrollbar-thumb); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover  { background: #ff2020; }
+
+/* ── Focus ring ────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ── Images ────────────────────────────────────────────────── */
+img { display: block; max-width: 100%; }
+
+/* ── Utility: visually hidden ─────────────────────────────── */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ── Page fade-in animation ────────────────────────────────── */
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.page-enter {
+  animation: pageFadeIn 0.4s ease forwards;
+}
+
+/* ── Glassmorphism utility ─────────────────────────────────── */
+.glass {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* ── Selection ─────────────────────────────────────────────── */
+::selection {
+  background: rgba(229,9,20,0.35);
+  color: #fff;
+}
